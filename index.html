@@ -1,136 +1,667 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Adeildo De Castro Lima — Engenheiro Civil</title>
-<meta name="description" content="Engenheiro civil em Jesuítas/PR: custos, planejamento, tecnologia aplicada à gestão e perícia TJPR.">
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adeildo De Castro Lima — Engenheiro Civil | Jesuítas/PR</title>
+<meta name="description" content="Engenharia civil com custos, planejamento, tecnologia aplicada à gestão e perícia TJPR. Atendimento em Jesuítas e no oeste do Paraná.">
+<meta name="theme-color" content="#1c1c1c">
 <style>
-:root{--c9:#232323;--c7:#4a4a4a;--c2:#ddd;--c1:#f2f0ec;--lar:#e86a10;--lar2:#c55408;--sombra:0 10px 30px rgba(0,0,0,.14);--raio:16px}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font-family:Arial,Helvetica,sans-serif;color:var(--c9);background:var(--c1);line-height:1.6}a{color:inherit}
-.container{width:min(1120px,92%);margin:auto}
-header{position:fixed;inset:0 0 auto;z-index:1000;background:rgba(35,35,35,.97);color:#fff;box-shadow:0 3px 16px rgba(0,0,0,.25)}
-.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{text-decoration:none;font-weight:800;line-height:1.15}.logo span{display:block;color:var(--lar);font-size:.76rem;text-transform:uppercase;letter-spacing:.16em}
-.menu{display:flex;gap:3px;list-style:none}.menu a{display:block;text-decoration:none;padding:10px;border-radius:8px;font-size:.93rem}
-.menu a:hover,.menu a.ativo{background:var(--lar)}.hamb{display:none;background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer}
-.hero{min-height:100svh;display:flex;align-items:center;padding:120px 0 72px;color:#fff;background:linear-gradient(115deg,rgba(25,25,25,.97),rgba(51,51,51,.93) 58%,rgba(197,84,8,.82) 135%)}
-.selo{display:inline-block;border:1px solid var(--lar);color:#ffb27a;padding:7px 13px;border-radius:99px;text-transform:uppercase;letter-spacing:.13em;font-size:.78rem;font-weight:700;margin-bottom:22px}
-.hero h1{font-size:clamp(2.6rem,7vw,5.3rem);line-height:1.02;max-width:860px}.hero h1 strong{color:var(--lar)}
-.hero p{font-size:clamp(1.05rem,2.4vw,1.32rem);max-width:760px;margin:26px 0 34px;color:#eee}
-.botoes{display:flex;flex-wrap:wrap;gap:14px}.botao{display:inline-block;text-decoration:none;font-weight:800;padding:14px 24px;border-radius:10px;background:var(--lar);color:#fff;border:0;cursor:pointer}
-.botao:hover{background:var(--lar2)}.botao.vazado{background:transparent;border:2px solid #fff}
-.numeros{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:52px}.numero{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:var(--raio);padding:20px}.numero b{display:block;font-size:1.5rem;color:#ffb27a}
-section{padding:92px 0}section:nth-of-type(even){background:#fff}
-.rotulo{color:var(--lar2);font-weight:800;text-transform:uppercase;letter-spacing:.15em;font-size:.82rem}
-h2{font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.12;margin:8px 0 18px}.intro{max-width:820px;color:var(--c7);font-size:1.08rem;margin-bottom:38px}
-.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.grade2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.cartao{background:#fff;border:1px solid var(--c2);border-top:5px solid var(--lar);border-radius:var(--raio);padding:28px;box-shadow:var(--sombra)}
-section:nth-of-type(even) .cartao{background:var(--c1)}.cartao h3{font-size:1.3rem;margin-bottom:10px}.cartao p,.cartao li{color:var(--c7)}.cartao ul{padding-left:20px}
-.icone{width:52px;height:52px;display:grid;place-items:center;background:var(--c9);color:var(--lar);border-radius:12px;font-weight:900;margin-bottom:18px}
-.linha{display:grid;grid-template-columns:190px 1fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--c2)}.periodo{font-weight:800;color:var(--lar2)}.linha p{color:var(--c7)}
-.destaque{background:var(--c9);color:#fff;border-radius:22px;padding:42px;display:grid;grid-template-columns:1.4fr .7fr;gap:36px;align-items:center}.destaque p{color:#ddd}.grande{font-size:clamp(2.2rem,5vw,3.8rem);font-weight:900;color:var(--lar);line-height:1.05}
-.calc{background:#fff;border-radius:var(--raio);padding:30px;box-shadow:var(--sombra);border:1px solid var(--c2)}
-.calc label{display:block;font-weight:700;margin:15px 0 6px}.calc input,.calc select{width:100%;padding:13px;border:1px solid #bbb;border-radius:9px;font-size:1rem;background:#fff}
-.calc button{width:100%;margin-top:22px;font-size:1rem}.resultado{display:none;margin-top:22px;background:#fff1e7;border-left:5px solid var(--lar);padding:18px;border-radius:10px;font-weight:700}
-.cidades{display:flex;flex-wrap:wrap;gap:13px}.cidade{background:var(--c9);color:#fff;padding:13px 20px;border-radius:99px;font-weight:700}.cidade:first-child{background:var(--lar)}
-.contato{background:var(--c9)!important;color:#fff}.contato .intro{color:#ddd}.contato .cartao{background:#333;border-color:#555;color:#fff}.contato .cartao p{color:#ddd}
-.telefone{font-size:clamp(1.5rem,4vw,2.4rem);font-weight:900;text-decoration:none;color:#ffb27a}
-footer{background:#171717;color:#bbb;padding:28px 0;text-align:center}.voltar{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;background:var(--lar);color:#fff;text-decoration:none;display:grid;place-items:center;font-weight:900;box-shadow:var(--sombra);z-index:900}
-@media(max-width:900px){.grade{grid-template-columns:1fr 1fr}.numeros{grid-template-columns:1fr 1fr}.hamb{display:block}.menu{display:none;position:absolute;top:68px;left:0;right:0;background:var(--c9);flex-direction:column;padding:14px 4%}.menu.aberto{display:flex}}
-@media(max-width:640px){section{padding:68px 0}.grade,.grade2,.destaque{grid-template-columns:1fr}.linha{grid-template-columns:1fr;gap:5px}.destaque{padding:28px}.numero{padding:15px}}
-</style></head><body>
-<header><nav class="container nav" aria-label="Navegação principal">
-<a class="logo" href="#inicio">Adeildo De Castro Lima<span>Engenheiro Civil</span></a>
-<button class="hamb" id="hamb" aria-label="Abrir menu" aria-expanded="false">☰</button>
-<ul class="menu" id="menu">
-<li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li>
-<li><a href="#formacao">Formação</a></li><li><a href="#pericia">Perícia</a></li><li><a href="#calculadoras">Calculadoras</a></li>
-<li><a href="#cidades">Cidades</a></li><li><a href="#contato">Contato</a></li></ul></nav></header>
+:root{
+  --preto:#1c1c1c; --grafite:#2b2b2b; --cinza:#5c5c5c; --cinza-claro:#e8e4de;
+  --fundo:#f5f2ed; --branco:#fff; --laranja:#e86a10; --laranja-escuro:#c55408;
+  --laranja-claro:#ffb27a; --linha:#ddd6cc; --sombra:0 18px 45px rgba(28,28,28,.14);
+  --raio:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--preto);background:var(--fundo);line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+.container{width:min(1180px,92%);margin:0 auto}
+::selection{background:var(--laranja);color:#fff}
+
+/* ===== Topo ===== */
+.topbar{background:var(--laranja);color:#fff;font-size:.85rem;font-weight:700}
+.topbar .container{display:flex;justify-content:space-between;gap:16px;padding:7px 0;flex-wrap:wrap}
+.topbar a{text-decoration:none}
+header{position:sticky;top:0;z-index:1000;background:rgba(28,28,28,.98);color:#fff;box-shadow:0 4px 22px rgba(0,0,0,.28)}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:13px;text-decoration:none;line-height:1.1}
+.logo-mark{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;background:var(--laranja);color:#fff;font-weight:900;font-size:1.25rem;clip-path:polygon(0 0,100% 0,100% 72%,72% 100%,0 100%)}
+.logo b{font-size:1.05rem;letter-spacing:.01em}
+.logo span{display:block;color:var(--laranja-claro);font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.18em;margin-top:3px}
+.menu{display:flex;align-items:center;gap:2px;list-style:none}
+.menu a{display:block;text-decoration:none;padding:11px 13px;border-radius:8px;font-size:.94rem;font-weight:700}
+.menu a:hover,.menu a.ativo{background:var(--laranja);color:#fff}
+.menu .cta{background:var(--laranja);margin-left:10px}
+.menu .cta:hover{background:var(--laranja-escuro)}
+.hamb{display:none;background:none;border:0;color:#fff;font-size:1.9rem;cursor:pointer;line-height:1}
+
+/* ===== Hero ===== */
+.hero{position:relative;color:#fff;overflow:hidden;background:
+  linear-gradient(102deg,rgba(20,20,20,.99) 0%,rgba(35,35,35,.97) 52%,rgba(197,84,8,.88) 125%)}
+.hero::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 1px,transparent 1px 72px),
+  repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 72px)}
+.hero::after{content:"";position:absolute;right:-130px;bottom:-190px;width:520px;height:520px;border:70px solid rgba(232,106,16,.22);border-radius:50%}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:92px 0 84px}
+.selo{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,178,122,.75);color:var(--laranja-claro);padding:8px 15px;border-radius:99px;text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;font-weight:900;margin-bottom:26px}
+.selo::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--laranja)}
+.hero h1{font-size:clamp(2.7rem,6.4vw,5.35rem);line-height:.98;letter-spacing:-.025em;max-width:760px}
+.hero h1 strong{color:var(--laranja)}
+.hero .sub{font-size:clamp(1.05rem,2.2vw,1.28rem);color:#eee;max-width:700px;margin:28px 0 36px}
+.botoes{display:flex;flex-wrap:wrap;gap:14px}
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:900;padding:16px 27px;border-radius:10px;background:var(--laranja);color:#fff;border:2px solid var(--laranja);cursor:pointer;font-size:1rem;transition:.2s}
+.botao:hover{background:var(--laranja-escuro);border-color:var(--laranja-escuro);transform:translateY(-2px)}
+.botao.vazado{background:transparent;border-color:rgba(255,255,255,.8)}
+.botao.vazado:hover{background:#fff;color:var(--preto);border-color:#fff}
+.botao.escuro{background:var(--preto);border-color:var(--preto)}
+.hero-foto{position:relative;justify-self:end;width:min(430px,100%)}
+.hero-foto::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:3px solid var(--laranja);border-radius:24px}
+.hero-foto img{position:relative;width:100%;aspect-ratio:4/4.7;object-fit:cover;object-position:center top;border-radius:24px;box-shadow:var(--sombra)}
+.hero-card{position:absolute;z-index:3;left:-34px;bottom:34px;background:#fff;color:var(--preto);border-radius:14px;padding:17px 20px;box-shadow:var(--sombra);border-left:6px solid var(--laranja);max-width:290px}
+.hero-card b{display:block;font-size:1.02rem;line-height:1.25}
+.hero-card span{color:var(--cinza);font-size:.9rem}
+.credenciais{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.18)}
+.credencial{padding:24px 22px;border-right:1px solid rgba(255,255,255,.18)}
+.credencial:last-child{border-right:0}
+.credencial b{display:block;color:var(--laranja-claro);font-size:1.28rem;line-height:1.15}
+.credencial span{color:#ddd;font-size:.92rem}
+
+/* ===== Seções ===== */
+section{padding:96px 0}
+section.branca{background:#fff}
+section.escura{background:var(--preto);color:#fff}
+.cabecalho{max-width:830px;margin-bottom:48px}
+.cabecalho.centro{margin-left:auto;margin-right:auto;text-align:center}
+.rotulo{display:inline-flex;align-items:center;gap:11px;color:var(--laranja-escuro);font-weight:900;text-transform:uppercase;letter-spacing:.17em;font-size:.8rem}
+.rotulo::before{content:"";width:38px;height:3px;background:var(--laranja)}
+.cabecalho.centro .rotulo::after{content:"";width:38px;height:3px;background:var(--laranja)}
+.escura .rotulo{color:var(--laranja-claro)}
+h2{font-size:clamp(2.05rem,4.6vw,3.45rem);line-height:1.06;letter-spacing:-.02em;margin:13px 0 17px}
+h2 strong{color:var(--laranja)}
+.intro{color:var(--cinza);font-size:1.09rem}
+.escura .intro{color:#ddd}
+
+/* Soluções */
+.solucoes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.solucao{position:relative;overflow:hidden;background:var(--grafite);color:#fff;border-radius:var(--raio);padding:38px 32px;min-height:340px;display:flex;flex-direction:column;box-shadow:var(--sombra)}
+.solucao::after{content:attr(data-num);position:absolute;right:14px;top:-24px;font-size:7.5rem;font-weight:900;color:rgba(255,255,255,.07);line-height:1}
+.solucao.destaque{background:var(--laranja)}
+.solucao .icone{position:relative;z-index:1;width:62px;height:62px;display:grid;place-items:center;border:2px solid rgba(255,255,255,.55);border-radius:14px;font-size:1.55rem;font-weight:900;margin-bottom:26px}
+.solucao h3{position:relative;z-index:1;font-size:1.55rem;line-height:1.15;margin-bottom:13px}
+.solucao p{position:relative;z-index:1;color:#e9e9e9}
+.solucao ul{position:relative;z-index:1;list-style:none;margin-top:20px;display:grid;gap:9px}
+.solucao li{padding-left:24px;position:relative;color:#f2f2f2}
+.solucao li::before{content:"✓";position:absolute;left:0;color:var(--laranja-claro);font-weight:900}
+.solucao.destaque li::before{color:#fff}
+
+/* Serviços */
+.servicos{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.servico{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:29px 25px;transition:.22s;position:relative;overflow:hidden}
+.servico::before{content:"";position:absolute;left:0;top:0;width:100%;height:5px;background:var(--laranja);transform:scaleX(0);transform-origin:left;transition:.25s}
+.servico:hover{transform:translateY(-6px);box-shadow:var(--sombra)}
+.servico:hover::before{transform:scaleX(1)}
+.servico .icone{width:54px;height:54px;display:grid;place-items:center;background:var(--preto);color:var(--laranja-claro);border-radius:13px;font-size:1.3rem;font-weight:900;margin-bottom:20px}
+.servico h3{font-size:1.16rem;line-height:1.25;margin-bottom:10px}
+.servico p{color:var(--cinza);font-size:.96rem}
+
+/* Áreas / frentes */
+.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.area{position:relative;min-height:255px;border-radius:var(--raio);overflow:hidden;padding:31px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(145deg,#3a3a3a,#1c1c1c);box-shadow:var(--sombra)}
+.area::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 2px,transparent 2px 18px)}
+.area::after{content:attr(data-tag);position:absolute;top:24px;left:27px;color:var(--laranja-claro);font-size:.76rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.area:nth-child(2),.area:nth-child(5){background:linear-gradient(145deg,var(--laranja),var(--laranja-escuro))}
+.area:nth-child(2)::after,.area:nth-child(5)::after{color:#fff}
+.area h3{position:relative;z-index:1;font-size:1.45rem;line-height:1.15;margin-bottom:10px}
+.area p{position:relative;z-index:1;color:#eee;font-size:.97rem}
+
+/* Processo */
+.processo{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:10px}
+.passo{position:relative;padding:8px 28px 8px 0}
+.passo:not(:last-child)::after{content:"";position:absolute;top:31px;left:72px;right:8px;height:2px;background:repeating-linear-gradient(90deg,var(--laranja) 0 8px,transparent 8px 15px)}
+.passo .num{position:relative;z-index:1;width:62px;height:62px;display:grid;place-items:center;border-radius:50%;background:var(--preto);color:#fff;border:4px solid var(--fundo);font-weight:900;font-size:1.15rem;margin-bottom:20px}
+.passo h3{font-size:1.15rem;margin-bottom:8px}
+.passo p{color:var(--cinza);font-size:.96rem;padding-right:12px}
+
+/* Sobre */
+.sobre-grid{display:grid;grid-template-columns:.88fr 1.12fr;gap:64px;align-items:center}
+.sobre-foto{position:relative}
+.sobre-foto::before{content:"";position:absolute;inset:-22px 22px 22px -22px;background:var(--laranja);border-radius:24px}
+.sobre-foto img{position:relative;width:100%;aspect-ratio:4/4.55;object-fit:cover;object-position:center top;border-radius:24px;box-shadow:var(--sombra)}
+.sobre-texto p{color:var(--cinza);margin-bottom:17px;font-size:1.04rem}
+.sobre-texto p strong{color:var(--preto)}
+.diferenciais{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:29px 0 34px}
+.diferencial{background:#fff;border:1px solid var(--linha);border-left:5px solid var(--laranja);border-radius:11px;padding:16px 18px;font-weight:800}
+.diferencial span{display:block;color:var(--cinza);font-weight:400;font-size:.91rem;margin-top:2px}
+.trajetoria{margin-top:70px;border-top:1px solid var(--linha)}
+.linha{display:grid;grid-template-columns:190px 1fr;gap:30px;padding:25px 0;border-bottom:1px solid var(--linha)}
+.periodo{font-weight:900;color:var(--laranja-escuro)}
+.linha h3{font-size:1.12rem}
+.linha p{color:var(--cinza)}
+
+/* Perícia */
+.pericia-box{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center;background:linear-gradient(120deg,#2b2b2b,#1c1c1c 62%,rgba(197,84,8,.92));color:#fff;border-radius:26px;padding:52px;box-shadow:var(--sombra);overflow:hidden;position:relative}
+.pericia-box::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 1px,transparent 1px 64px)}
+.pericia-box>*{position:relative;z-index:1}
+.pericia-box h2{margin-top:0}
+.pericia-box p{color:#e8e8e8;max-width:700px}
+.pericia-selo{justify-self:end;text-align:center;border:2px solid rgba(255,255,255,.55);border-radius:20px;padding:34px 38px}
+.pericia-selo b{display:block;font-size:3rem;line-height:1;color:var(--laranja-claro)}
+.pericia-selo span{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:900}
+
+/* Calculadoras */
+.calculadoras{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.calc{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:32px;box-shadow:0 12px 34px rgba(28,28,28,.09)}
+.calc h3{font-size:1.35rem;margin-bottom:6px}
+.calc>p{color:var(--cinza);font-size:.95rem}
+.calc label{display:block;font-weight:800;margin:17px 0 6px}
+.calc input,.calc select,.calc textarea{width:100%;padding:14px;border:1px solid #c9c2b8;border-radius:10px;font:inherit;background:#fff;color:var(--preto)}
+.calc input:focus,.calc select:focus,.calc textarea:focus{outline:3px solid rgba(232,106,16,.28);border-color:var(--laranja)}
+.calc button{width:100%;margin-top:24px}
+.resultado{display:none;margin-top:22px;background:#fff1e7;border-left:6px solid var(--laranja);padding:18px;border-radius:10px;font-weight:800}
+
+/* Cidades e contato */
+.cidades{display:flex;flex-wrap:wrap;gap:12px}
+.cidade{background:#fff;border:1px solid var(--linha);padding:13px 20px;border-radius:99px;font-weight:900}
+.cidade:first-child{background:var(--laranja);border-color:var(--laranja);color:#fff}
+.contato-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:stretch}
+.contato-info{background:var(--laranja);color:#fff;border-radius:var(--raio);padding:40px}
+.contato-info h3{font-size:1.8rem;line-height:1.15;margin-bottom:15px}
+.contato-info p{color:#fff3ea;margin-bottom:24px}
+.telefone{display:block;font-size:clamp(1.65rem,4vw,2.45rem);font-weight:900;text-decoration:none;line-height:1.1;margin-bottom:24px}
+.dados{border-top:1px solid rgba(255,255,255,.45);padding-top:22px;display:grid;gap:7px}
+.form-contato{background:#fff;color:var(--preto);border-radius:var(--raio);padding:36px;box-shadow:var(--sombra)}
+.form-contato h3{font-size:1.45rem}
+.form-contato>p{color:var(--cinza);font-size:.96rem}
+.form-dupla{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+
+/* Rodapé e flutuante */
+footer{background:#141414;color:#bbb;padding:52px 0 28px}
+.rodape{display:grid;grid-template-columns:1.3fr .7fr .7fr;gap:42px;padding-bottom:34px;border-bottom:1px solid #333}
+.rodape h3{color:#fff;margin-bottom:14px}
+.rodape a{display:block;text-decoration:none;padding:4px 0}
+.rodape a:hover{color:var(--laranja-claro)}
+.copy{padding-top:24px;text-align:center;font-size:.9rem}
+.whats-flutuante{position:fixed;right:22px;bottom:22px;z-index:1100;display:flex;align-items:center;gap:11px;background:var(--laranja);color:#fff;text-decoration:none;font-weight:900;padding:14px 19px 14px 15px;border-radius:99px;box-shadow:0 14px 34px rgba(0,0,0,.32);transition:.2s}
+.whats-flutuante:hover{background:var(--laranja-escuro);transform:translateY(-3px)}
+.whats-flutuante svg{width:29px;height:29px;fill:#fff;flex:0 0 29px}
+
+.revelar{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
+.revelar.visivel{opacity:1;transform:none}
+
+@media(max-width:1020px){
+  .servicos{grid-template-columns:repeat(2,1fr)}
+  .processo{grid-template-columns:repeat(2,1fr);gap:34px}
+  .passo:not(:last-child)::after{display:none}
+}
+@media(max-width:900px){
+  html{scroll-padding-top:78px}
+  .topbar{display:none}
+  .hamb{display:block}
+  .menu{display:none;position:absolute;top:74px;left:0;right:0;background:var(--preto);flex-direction:column;align-items:stretch;padding:16px 4% 22px;box-shadow:0 18px 30px rgba(0,0,0,.3)}
+  .menu.aberto{display:flex}
+  .menu .cta{margin:8px 0 0;text-align:center}
+  .hero-grid{grid-template-columns:1fr;padding:70px 0 62px;gap:58px}
+  .hero-foto{justify-self:center;width:min(390px,92%)}
+  .hero-card{left:-8px}
+  .credenciais{grid-template-columns:1fr 1fr}
+  .credencial{border-bottom:1px solid rgba(255,255,255,.18)}
+  .solucoes,.areas{grid-template-columns:1fr}
+  .solucao{min-height:0}
+  .sobre-grid,.pericia-box,.contato-grid{grid-template-columns:1fr}
+  .sobre-foto{width:min(430px,92%);margin:0 auto}
+  .pericia-selo{justify-self:start}
+  .calculadoras{grid-template-columns:1fr}
+  .rodape{grid-template-columns:1fr 1fr}
+}
+@media(max-width:620px){
+  section{padding:72px 0}
+  .logo b{font-size:.96rem}
+  .hero h1{font-size:2.75rem}
+  .botoes .botao{width:100%}
+  .credenciais{grid-template-columns:1fr}
+  .credencial{border-right:0}
+  .servicos,.processo,.diferenciais,.form-dupla{grid-template-columns:1fr}
+  .linha{grid-template-columns:1fr;gap:4px}
+  .pericia-box,.contato-info,.form-contato{padding:31px 24px}
+  .rodape{grid-template-columns:1fr}
+  .whats-flutuante{right:15px;bottom:15px;padding:13px}
+  .whats-flutuante span{display:none}
+  .hero-card{position:relative;left:0;bottom:0;margin-top:34px;max-width:none}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .revelar{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>Jesuítas/PR · Atendimento no oeste do Paraná</span>
+    <a href="https://wa.me/5513981864765" target="_blank" rel="noopener">WhatsApp (13) 98186-4765</a>
+  </div>
+</div>
+
+<header>
+  <nav class="container nav" aria-label="Navegação principal">
+    <a class="logo" href="#inicio" aria-label="Adeildo De Castro Lima — início">
+      <span class="logo-mark">A</span>
+      <span><b>Adeildo De Castro Lima</b><span>Engenheiro Civil</span></span>
+    </a>
+    <button class="hamb" id="hamb" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#solucoes">Soluções</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#areas">Áreas</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#pericia">Perícia</a></li>
+      <li><a class="cta" href="#contato">Solicitar contato</a></li>
+    </ul>
+  </nav>
+</header>
+
 <main>
-<section class="hero" id="inicio"><div class="container">
-<span class="selo">Jesuítas · Oeste do Paraná</span>
-<img src="foto.jpg" alt="Adeildo" style="width:180px;height:180px;object-fit:cover;border-radius:50%;border:4px solid #e67e22;margin-bottom:24px"><h1>Engenharia civil com <strong>organização, custo e planejamento.</strong></h1>
-<p>Sou Adeildo De Castro Lima, engenheiro civil, pós-graduado em Gestão e Governança Pública e perito credenciado no TJPR. Atuo com custos, planejamento e tecnologia aplicada à gestão.</p>
-<div class="botoes"><a class="botao" href="https://wa.me/5513981864765" target="_blank" rel="noopener">Falar no WhatsApp</a><a class="botao vazado" href="#servicos">Conhecer serviços</a></div>
-<div class="numeros"><div class="numero"><b>CREA</b>Registro ativo</div><div class="numero"><b>TJPR</b>Perito credenciado</div><div class="numero"><b>Pós</b>Gestão e Governança</div><div class="numero"><b>Oeste PR</b>Atendimento regional</div></div>
-</div></section>
+  <!-- HERO -->
+  <section class="hero" id="inicio" style="padding:0">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="selo">Engenharia · Gestão · Tecnologia</span>
+          <h1>Soluções em engenharia com <strong>planejamento e controle.</strong></h1>
+          <p class="sub">Sou Adeildo De Castro Lima, engenheiro civil e pós-graduado em Gestão e Governança Pública. Trabalho com custos, planejamento, tecnologia aplicada à gestão e perícia em Engenharia Civil no TJPR.</p>
+          <div class="botoes">
+            <a class="botao" href="https://wa.me/5513981864765?text=Ol%C3%A1%2C%20Adeildo.%20Gostaria%20de%20falar%20sobre%20um%20servi%C3%A7o%20de%20engenharia%20civil." target="_blank" rel="noopener">Falar no WhatsApp</a>
+            <a class="botao vazado" href="#solucoes">Conhecer soluções</a>
+          </div>
+        </div>
+        <div class="hero-foto">
+          <img src="foto.jpg" alt="Foto de Adeildo De Castro Lima, engenheiro civil">
+          <div class="hero-card">
+            <b>Adeildo De Castro Lima</b>
+            <span>Engenheiro Civil · Jesuítas/PR<br>CREA-SP 5071516010, com visto no CREA-PR</span>
+          </div>
+        </div>
+      </div>
+      <div class="credenciais" aria-label="Credenciais">
+        <div class="credencial"><b>Engenharia Civil</b><span>Graduação pela Unisanta</span></div>
+        <div class="credencial"><b>Pós-graduação</b><span>Gestão e Governança Pública</span></div>
+        <div class="credencial"><b>Perito TJPR</b><span>Credencial validada no CAJU</span></div>
+        <div class="credencial"><b>Oeste do Paraná</b><span>Atendimento regional</span></div>
+      </div>
+    </div>
+  </section>
 
-<section id="sobre"><div class="container"><span class="rotulo">Sobre</span><h2>Trajetória construída com responsabilidade</h2>
-<p class="intro">Minha formação une Engenharia Civil, gestão pública e uma longa experiência anterior na área da saúde. Essa combinação desenvolveu disciplina, atenção às normas, decisão sob pressão e compromisso com segurança.</p>
-<div class="grade">
-<article class="cartao"><div class="icone">01</div><h3>Engenharia Civil</h3><p>Graduação pela Universidade Santa Cecília — Unisanta, concluída em 2024, com vivência acadêmica em laboratórios e Escritório Modelo.</p></article>
-<article class="cartao"><div class="icone">02</div><h3>Gestão</h3><p>Pós-graduação em Gestão e Governança Pública pela Faculdade Focus, concluída em 2025.</p></article>
-<article class="cartao"><div class="icone">03</div><h3>Tecnologia</h3><p>Experiência profissional com custos, planejamento, ferramentas de controle, integração de plataformas e redução de retrabalho.</p></article>
-</div></div></section>
+  <!-- SOLUÇÕES -->
+  <section id="solucoes">
+    <div class="container">
+      <div class="cabecalho revelar">
+        <span class="rotulo">Soluções</span>
+        <h2>Organização para decidir, <strong>controlar e executar melhor.</strong></h2>
+        <p class="intro">Cada trabalho começa com escopo claro: o que será analisado, quais informações são necessárias e qual entrega será feita.</p>
+      </div>
+      <div class="solucoes">
+        <article class="solucao revelar" data-num="01">
+          <div class="icone">◈</div>
+          <h3>Planejar</h3>
+          <p>Estruturação de etapas, prazos, responsabilidades e informações para reduzir improvisos.</p>
+          <ul><li>Planejamento de atividades</li><li>Organização de cronogramas</li><li>Definição de prioridades</li></ul>
+        </article>
+        <article class="solucao destaque revelar" data-num="02">
+          <div class="icone">R$</div>
+          <h3>Controlar custos</h3>
+          <p>Controles e planilhas para acompanhar valores, comparar cenários e enxergar desvios.</p>
+          <ul><li>Organização de custos</li><li>Planilhas de acompanhamento</li><li>Indicadores e conferências</li></ul>
+        </article>
+        <article class="solucao revelar" data-num="03">
+          <div class="icone">⌘</div>
+          <h3>Aplicar tecnologia</h3>
+          <p>Ferramentas digitais para integrar informações, automatizar rotinas e diminuir retrabalho.</p>
+          <ul><li>Ferramentas de controle</li><li>Integração de plataformas</li><li>Automação de processos</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<section id="servicos"><div class="container"><span class="rotulo">Serviços</span><h2>Áreas de atuação</h2>
-<p class="intro">Atendimento técnico organizado, com escopo definido antes do início de cada trabalho.</p>
-<div class="grade">
-<article class="cartao"><div class="icone">R$</div><h3>Custos e planejamento</h3><ul><li>Organização de custos</li><li>Planilhas e controles</li><li>Acompanhamento de etapas</li><li>Redução de retrabalho</li></ul></article>
-<article class="cartao"><div class="icone">⌘</div><h3>Tecnologia aplicada</h3><ul><li>Ferramentas de controle</li><li>Integração de plataformas</li><li>Automação de rotinas</li><li>Organização de informações</li></ul></article>
-<article class="cartao"><div class="icone">§</div><h3>Perícia em Engenharia Civil</h3><ul><li>Credenciamento no TJPR</li><li>Análise técnica documental</li><li>Quesitos e esclarecimentos</li><li>Trabalho conforme nomeação</li></ul></article>
-</div></div></section>
+  <!-- SERVIÇOS -->
+  <section class="branca" id="servicos">
+    <div class="container">
+      <div class="cabecalho centro revelar">
+        <span class="rotulo">Serviços</span>
+        <h2>Serviços e <strong>frentes de trabalho</strong></h2>
+        <p class="intro">Atuação técnica e de gestão, sempre dentro das atribuições profissionais e do escopo combinado.</p>
+      </div>
+      <div class="servicos">
+        <article class="servico revelar"><div class="icone">R$</div><h3>Custos e orçamento</h3><p>Organização de valores, composições, planilhas e acompanhamento de gastos.</p></article>
+        <article class="servico revelar"><div class="icone">▦</div><h3>Planejamento</h3><p>Estruturação de etapas, prazos, responsáveis e pontos de controle.</p></article>
+        <article class="servico revelar"><div class="icone">↗</div><h3>Indicadores de gestão</h3><p>Quadros de acompanhamento para transformar dados dispersos em informação útil.</p></article>
+        <article class="servico revelar"><div class="icone">⌘</div><h3>Tecnologia aplicada</h3><p>Ferramentas de controle, integração de plataformas e automação de rotinas.</p></article>
+        <article class="servico revelar"><div class="icone">▤</div><h3>Gestão documental</h3><p>Organização, conferência e rastreabilidade de documentos e informações técnicas.</p></article>
+        <article class="servico revelar"><div class="icone">§</div><h3>Perícia TJPR</h3><p>Atuação como perito em Engenharia Civil conforme credenciamento e nomeação judicial.</p></article>
+        <article class="servico revelar"><div class="icone">◎</div><h3>Análise técnica</h3><p>Leitura organizada de informações e documentos para apoiar decisões.</p></article>
+        <article class="servico revelar"><div class="icone">⚙</div><h3>Melhoria de processos</h3><p>Revisão de rotinas para reduzir retrabalho, perdas de informação e controles manuais.</p></article>
+      </div>
+    </div>
+  </section>
 
-<section id="formacao"><div class="container"><span class="rotulo">Experiência e formação</span><h2>Formação e trajetória profissional</h2>
-<article class="linha"><div class="periodo">2024 — 2025</div><div><h3>Pós-graduação em Gestão e Governança Pública</h3><p>Faculdade Focus.</p></div></article>
-<article class="linha"><div class="periodo">2019 — 2024</div><div><h3>Engenharia Civil</h3><p>Universidade Santa Cecília — Unisanta. Formação acadêmica com laboratórios e Escritório Modelo.</p></div></article>
-<article class="linha"><div class="periodo">Desde 2025</div><div><h3>Custos, planejamento e tecnologia</h3><p>Escola Instructiva: ferramentas de controle, integração de plataformas, organização de processos e redução de retrabalho.</p></div></article>
-<article class="linha"><div class="periodo">2011 — 2026</div><div><h3>Técnico de enfermagem — SAMU 192</h3><p>Experiência anterior em urgência, trabalho sob pressão, decisões rápidas e cumprimento rigoroso de normas e segurança.</p></div></article>
-<article class="linha"><div class="periodo">2000 — 2014</div><div><h3>Auxiliar de enfermagem — pronto-socorro</h3><p>Experiência anterior em ambiente hospitalar de urgência e emergência em São Bernardo do Campo/SP.</p></div></article>
-</div></section>
+  <!-- ÁREAS -->
+  <section id="areas">
+    <div class="container">
+      <div class="cabecalho revelar">
+        <span class="rotulo">Áreas de atuação</span>
+        <h2>Onde posso <strong>contribuir</strong></h2>
+        <p class="intro">Frentes de trabalho ligadas à minha formação e à experiência profissional em custos, planejamento e tecnologia aplicada à gestão.</p>
+      </div>
+      <div class="areas">
+        <article class="area revelar" data-tag="Custos"><h3>Controle financeiro de atividades</h3><p>Planilhas, acompanhamento de valores e organização de informações para decisão.</p></article>
+        <article class="area revelar" data-tag="Planejamento"><h3>Organização de etapas e prazos</h3><p>Estruturação de rotinas, prioridades, responsáveis e pontos de verificação.</p></article>
+        <article class="area revelar" data-tag="Tecnologia"><h3>Ferramentas e automação</h3><p>Controles digitais e integração de plataformas para reduzir retrabalho.</p></article>
+        <article class="area revelar" data-tag="Gestão pública"><h3>Gestão e governança</h3><p>Formação voltada a processos, controle, transparência e organização institucional.</p></article>
+        <article class="area revelar" data-tag="Perícia"><h3>Engenharia Civil no TJPR</h3><p>Credencial validada no Cadastro de Auxiliares da Justiça, aguardando nomeação.</p></article>
+        <article class="area revelar" data-tag="Região"><h3>Oeste do Paraná</h3><p>Base em Jesuítas, com disponibilidade para atendimento e deslocamento regional.</p></article>
+      </div>
+    </div>
+  </section>
 
-<section id="pericia"><div class="container"><span class="rotulo">Perícia TJPR</span><h2>Perito em Engenharia Civil</h2>
-<div class="destaque"><div><p>Credencial de <strong>Perito — Engenharia Civil</strong> validada no Cadastro de Auxiliares da Justiça do Tribunal de Justiça do Paraná — CAJU/TJPR, aguardando nomeação.</p>
-<p style="margin-top:16px">Cadastro para atuação em seções judiciárias da região, conforme nomeações e normas do Tribunal.</p></div><div class="grande">CAJU<br>TJPR</div></div>
-</div></section>
+  <!-- PROCESSO -->
+  <section class="branca" id="processo">
+    <div class="container">
+      <div class="cabecalho revelar">
+        <span class="rotulo">Como funciona</span>
+        <h2>Um processo simples, <strong>sem promessa vazia.</strong></h2>
+      </div>
+      <div class="processo">
+        <article class="passo revelar"><div class="num">1</div><h3>Conversa inicial</h3><p>Você explica a necessidade, a cidade e o objetivo do trabalho.</p></article>
+        <article class="passo revelar"><div class="num">2</div><h3>Escopo definido</h3><p>Combinamos entregas, informações necessárias, prazo e limites do serviço.</p></article>
+        <article class="passo revelar"><div class="num">3</div><h3>Execução organizada</h3><p>O trabalho é conduzido com registros, controles e comunicação clara.</p></article>
+        <article class="passo revelar"><div class="num">4</div><h3>Entrega e conferência</h3><p>Você recebe o material combinado e pode conferir os pontos principais.</p></article>
+      </div>
+    </div>
+  </section>
 
-<section id="calculadoras"><div class="container"><span class="rotulo">Ferramentas</span><h2>Calculadoras rápidas</h2>
-<p class="intro">Estimativas para conferência inicial. Não substituem projeto, quantitativo detalhado ou orientação técnica específica.</p>
-<div class="grade2">
-<form class="calc" id="formConcreto"><h3>Volume de concreto</h3>
-<label for="comprimento">Comprimento (m)</label><input id="comprimento" type="number" min="0" step="0.01" placeholder="Ex.: 10" required>
-<label for="largura">Largura (m)</label><input id="largura" type="number" min="0" step="0.01" placeholder="Ex.: 5" required>
-<label for="espessura">Espessura (m)</label><input id="espessura" type="number" min="0" step="0.01" placeholder="Ex.: 0,10" required>
-<label for="margem">Margem de segurança (%)</label><input id="margem" type="number" min="0" step="1" value="10" required>
-<button class="botao" type="submit">Calcular concreto</button><div class="resultado" id="resConcreto" aria-live="polite"></div></form>
-<form class="calc" id="formArea"><h3>Área</h3>
-<label for="forma">Forma</label><select id="forma"><option value="retangulo">Retângulo / quadrado</option><option value="circulo">Círculo</option><option value="triangulo">Triângulo</option></select>
-<label for="medidaA" id="rotuloA">Comprimento (m)</label><input id="medidaA" type="number" min="0" step="0.01" placeholder="Ex.: 10" required>
-<label for="medidaB" id="rotuloB">Largura (m)</label><input id="medidaB" type="number" min="0" step="0.01" placeholder="Ex.: 5" required>
-<button class="botao" type="submit">Calcular área</button><div class="resultado" id="resArea" aria-live="polite"></div></form>
-</div></div></section>
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-foto revelar">
+          <img src="foto.jpg" alt="Adeildo De Castro Lima">
+        </div>
+        <div class="sobre-texto revelar">
+          <span class="rotulo">Sobre</span>
+          <h2>Engenharia, gestão e <strong>responsabilidade.</strong></h2>
+          <p>Sou <strong>Adeildo De Castro Lima</strong>, engenheiro civil formado pela Universidade Santa Cecília — Unisanta e pós-graduado em Gestão e Governança Pública pela Faculdade Focus.</p>
+          <p>Minha experiência profissional recente está em <strong>custos, planejamento e tecnologia aplicada à gestão</strong>, com criação de ferramentas de controle, integração de plataformas e redução de retrabalho.</p>
+          <p>Antes da engenharia, trabalhei por muitos anos na área da saúde, incluindo SAMU 192 e pronto-socorro. Essa trajetória reforçou disciplina, atenção às normas, trabalho sob pressão e compromisso com segurança.</p>
+          <div class="diferenciais">
+            <div class="diferencial">Formação técnica<span>Engenharia Civil e gestão pública</span></div>
+            <div class="diferencial">Visão de controle<span>Custos, prazos e indicadores</span></div>
+            <div class="diferencial">Tecnologia prática<span>Ferramentas para reduzir retrabalho</span></div>
+            <div class="diferencial">Atendimento regional<span>Jesuítas e oeste do Paraná</span></div>
+          </div>
+          <a class="botao escuro" href="#contato">Conversar sobre um serviço</a>
+        </div>
+      </div>
 
-<section id="cidades"><div class="container"><span class="rotulo">Atendimento</span><h2>Cidades e região</h2>
-<p class="intro">Base em Jesuítas/PR, com disponibilidade para atendimento e deslocamento no oeste do Paraná.</p>
-<div class="cidades"><span class="cidade">Jesuítas</span><span class="cidade">Assis Chateaubriand</span><span class="cidade">Cafelândia</span><span class="cidade">Palotina</span><span class="cidade">Toledo</span><span class="cidade">Cascavel</span><span class="cidade">Região</span></div>
-</div></section>
+      <div class="trajetoria">
+        <article class="linha"><div class="periodo">2024 — 2025</div><div><h3>Pós-graduação em Gestão e Governança Pública</h3><p>Faculdade Focus.</p></div></article>
+        <article class="linha"><div class="periodo">2019 — 2024</div><div><h3>Engenharia Civil</h3><p>Universidade Santa Cecília — Unisanta, com vivência acadêmica em laboratórios e Escritório Modelo.</p></div></article>
+        <article class="linha"><div class="periodo">Desde 2025</div><div><h3>Custos, planejamento e tecnologia</h3><p>Escola Instructiva: ferramentas de controle, integração de plataformas, organização de processos e redução de retrabalho.</p></div></article>
+        <article class="linha"><div class="periodo">2011 — 2026</div><div><h3>Técnico de enfermagem — SAMU 192</h3><p>Experiência anterior em urgência, decisões rápidas, normas rigorosas e segurança.</p></div></article>
+        <article class="linha"><div class="periodo">2000 — 2014</div><div><h3>Auxiliar de enfermagem — pronto-socorro</h3><p>Experiência anterior em ambiente hospitalar de urgência e emergência em São Bernardo do Campo/SP.</p></div></article>
+      </div>
+    </div>
+  </section>
 
-<section class="contato" id="contato"><div class="container"><span class="rotulo">Contato</span><h2>Vamos conversar?</h2>
-<p class="intro">Envie cidade, tipo de serviço e uma descrição resumida da necessidade.</p>
-<div class="grade2">
-<article class="cartao"><h3>WhatsApp</h3><p><a class="telefone" href="https://wa.me/5513981864765" target="_blank" rel="noopener">(13) 98186-4765</a></p>
-<p style="margin-top:16px"><a class="botao" href="https://wa.me/5513981864765?text=Ol%C3%A1%2C%20Adeildo.%20Gostaria%20de%20falar%20sobre%20um%20servi%C3%A7o%20de%20engenharia%20civil." target="_blank" rel="noopener">Enviar mensagem</a></p></article>
-<article class="cartao"><h3>Dados profissionais</h3><p><strong>Adeildo De Castro Lima</strong><br>Engenheiro Civil<br>CREA-SP 5071516010, com visto no CREA-PR<br>Jesuítas/PR</p></article>
-</div></div></section>
+  <!-- PERÍCIA -->
+  <section class="branca" id="pericia">
+    <div class="container">
+      <div class="pericia-box revelar">
+        <div>
+          <span class="rotulo" style="color:var(--laranja-claro)">Perícia judicial</span>
+          <h2>Perito em Engenharia Civil — TJPR</h2>
+          <p>Credencial de <strong>Perito — Engenharia Civil</strong> validada no Cadastro de Auxiliares da Justiça do Tribunal de Justiça do Paraná — CAJU/TJPR, aguardando nomeação.</p>
+          <p style="margin-top:14px">A atuação ocorre conforme nomeações, quesitos e normas do Tribunal.</p>
+        </div>
+        <div class="pericia-selo"><b>CAJU</b><span>TJPR · Engenharia Civil</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULADORAS -->
+  <section id="calculadoras">
+    <div class="container">
+      <div class="cabecalho revelar">
+        <span class="rotulo">Ferramentas</span>
+        <h2>Calculadoras <strong>rápidas</strong></h2>
+        <p class="intro">Estimativas para conferência inicial. Não substituem projeto, quantitativo detalhado ou orientação técnica específica.</p>
+      </div>
+      <div class="calculadoras">
+        <form class="calc revelar" id="formConcreto">
+          <h3>Volume de concreto</h3>
+          <p>Informe as medidas em metros.</p>
+          <label for="comprimento">Comprimento (m)</label>
+          <input id="comprimento" type="number" min="0" step="0.01" placeholder="Ex.: 10" required>
+          <label for="largura">Largura (m)</label>
+          <input id="largura" type="number" min="0" step="0.01" placeholder="Ex.: 5" required>
+          <label for="espessura">Espessura (m)</label>
+          <input id="espessura" type="number" min="0" step="0.01" placeholder="Ex.: 0,10" required>
+          <label for="margem">Margem de segurança (%)</label>
+          <input id="margem" type="number" min="0" step="1" value="10" required>
+          <button class="botao" type="submit">Calcular concreto</button>
+          <div class="resultado" id="resConcreto" aria-live="polite"></div>
+        </form>
+
+        <form class="calc revelar" id="formArea">
+          <h3>Área</h3>
+          <p>Retângulo, triângulo ou círculo.</p>
+          <label for="forma">Forma</label>
+          <select id="forma">
+            <option value="retangulo">Retângulo / quadrado</option>
+            <option value="circulo">Círculo</option>
+            <option value="triangulo">Triângulo</option>
+          </select>
+          <label for="medidaA" id="rotuloA">Comprimento (m)</label>
+          <input id="medidaA" type="number" min="0" step="0.01" placeholder="Ex.: 10" required>
+          <label for="medidaB" id="rotuloB">Largura (m)</label>
+          <input id="medidaB" type="number" min="0" step="0.01" placeholder="Ex.: 5" required>
+          <button class="botao" type="submit">Calcular área</button>
+          <div class="resultado" id="resArea" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIDADES -->
+  <section class="branca" id="cidades">
+    <div class="container">
+      <div class="cabecalho revelar">
+        <span class="rotulo">Atendimento</span>
+        <h2>Jesuítas e <strong>oeste do Paraná</strong></h2>
+        <p class="intro">Base em Jesuítas/PR, com disponibilidade para atendimento e deslocamento na região.</p>
+      </div>
+      <div class="cidades revelar">
+        <span class="cidade">Jesuítas</span>
+        <span class="cidade">Assis Chateaubriand</span>
+        <span class="cidade">Cafelândia</span>
+        <span class="cidade">Palotina</span>
+        <span class="cidade">Toledo</span>
+        <span class="cidade">Cascavel</span>
+        <span class="cidade">Região</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="escura" id="contato">
+    <div class="container">
+      <div class="cabecalho revelar">
+        <span class="rotulo">Contato</span>
+        <h2>Vamos discutir <strong>seu próximo passo?</strong></h2>
+        <p class="intro">Envie cidade, tipo de serviço e uma descrição resumida da necessidade.</p>
+      </div>
+      <div class="contato-grid">
+        <aside class="contato-info revelar">
+          <h3>Fale direto comigo</h3>
+          <p>Atendimento pelo WhatsApp, sem intermediários.</p>
+          <a class="telefone" href="https://wa.me/5513981864765" target="_blank" rel="noopener">(13) 98186-4765</a>
+          <a class="botao escuro" href="https://wa.me/5513981864765?text=Ol%C3%A1%2C%20Adeildo.%20Gostaria%20de%20falar%20sobre%20um%20servi%C3%A7o%20de%20engenharia%20civil." target="_blank" rel="noopener">Abrir WhatsApp</a>
+          <div class="dados">
+            <span><strong>Adeildo De Castro Lima</strong></span>
+            <span>Engenheiro Civil</span>
+            <span>CREA-SP 5071516010, com visto no CREA-PR</span>
+            <span>Jesuítas/PR</span>
+          </div>
+        </aside>
+
+        <form class="form-contato calc revelar" id="formContato" style="box-shadow:var(--sombra)">
+          <h3>Montar mensagem</h3>
+          <p>Preencha e envie pelo WhatsApp.</p>
+          <div class="form-dupla">
+            <div>
+              <label for="nome">Seu nome</label>
+              <input id="nome" type="text" placeholder="Nome" required>
+            </div>
+            <div>
+              <label for="cidade">Cidade</label>
+              <input id="cidade" type="text" placeholder="Cidade/UF" required>
+            </div>
+          </div>
+          <label for="assunto">Assunto</label>
+          <select id="assunto">
+            <option>Custos e planejamento</option>
+            <option>Tecnologia aplicada à gestão</option>
+            <option>Perícia em Engenharia Civil</option>
+            <option>Outro serviço</option>
+          </select>
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" rows="4" placeholder="Descreva resumidamente o que você precisa." required></textarea>
+          <button class="botao" type="submit">Enviar pelo WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="container">© <span id="ano"></span> Adeildo De Castro Lima — Engenheiro Civil. Jesuítas/PR.</div></footer>
-<a class="voltar" href="#inicio" aria-label="Voltar ao topo">↑</a>
+
+<footer>
+  <div class="container">
+    <div class="rodape">
+      <div>
+        <h3>Adeildo De Castro Lima</h3>
+        <p>Engenharia civil com custos, planejamento, tecnologia aplicada à gestão e perícia TJPR.</p>
+      </div>
+      <div>
+        <h3>Navegação</h3>
+        <a href="#solucoes">Soluções</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#areas">Áreas de atuação</a>
+        <a href="#sobre">Sobre</a>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <a href="https://wa.me/5513981864765" target="_blank" rel="noopener">WhatsApp (13) 98186-4765</a>
+        <a href="#pericia">Perícia TJPR</a>
+        <a href="#calculadoras">Calculadoras</a>
+        <a href="#cidades">Cidades atendidas</a>
+      </div>
+    </div>
+    <div class="copy">© <span id="ano"></span> Adeildo De Castro Lima — Engenheiro Civil · Jesuítas/PR</div>
+  </div>
+</footer>
+
+<a class="whats-flutuante" href="https://wa.me/5513981864765?text=Ol%C3%A1%2C%20Adeildo.%20Gostaria%20de%20falar%20sobre%20um%20servi%C3%A7o%20de%20engenharia%20civil." target="_blank" rel="noopener" aria-label="Falar com Adeildo no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 27l5.6-1.4c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.8 1 1-3.7-.2-.4c-1-1.6-1.5-3.4-1.5-5.3C6 9.7 10.5 5.3 16 5.3s10 4.4 10 9.7-4.5 9.7-10 9.7zm5.5-7.2c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
 <script>
-const menu=document.getElementById('menu'),hamb=document.getElementById('hamb');
-hamb.onclick=()=>{const a=menu.classList.toggle('aberto');hamb.setAttribute('aria-expanded',a);hamb.textContent=a?'✕':'☰'};
-menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.classList.remove('aberto');hamb.textContent='☰'});
-const links=[...menu.querySelectorAll('a')];
-const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('ativo',a.hash==='#'+e.target.id))}),{rootMargin:'-35% 0px -55% 0px'});
-links.forEach(a=>{const s=document.querySelector(a.hash);if(s)obs.observe(s)});
-const fmt=n=>n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
-document.getElementById('formConcreto').onsubmit=e=>{e.preventDefault();
-const v=+comprimento.value*+largura.value*+espessura.value,m=+margem.value||0,r=document.getElementById('resConcreto');
-r.style.display='block';r.innerHTML=`Volume: ${fmt(v)} m³<br>Com ${fmt(m)}% de margem: ${fmt(v*(1+m/100))} m³`};
-const forma=document.getElementById('forma');
-function ajustar(){const c=forma.value==='circulo';rotuloA.textContent=c?'Raio (m)':forma.value==='triangulo'?'Base (m)':'Comprimento (m)';
-rotuloB.style.display=c?'none':'block';medidaB.style.display=c?'none':'block';medidaB.required=!c}
-forma.onchange=ajustar;ajustar();
-document.getElementById('formArea').onsubmit=e=>{e.preventDefault();const a=+medidaA.value,b=+medidaB.value;
-const area=forma.value==='circulo'?Math.PI*a*a:forma.value==='triangulo'?a*b/2:a*b,r=document.getElementById('resArea');
-r.style.display='block';r.textContent=`Área calculada: ${fmt(area)} m²`};
-document.getElementById('ano').textContent=new Date().getFullYear();
-</script></body></html>
+const menu = document.getElementById('menu');
+const hamb = document.getElementById('hamb');
+
+hamb.addEventListener('click', () => {
+  const aberto = menu.classList.toggle('aberto');
+  hamb.setAttribute('aria-expanded', aberto);
+  hamb.textContent = aberto ? '✕' : '☰';
+});
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  menu.classList.remove('aberto');
+  hamb.setAttribute('aria-expanded', 'false');
+  hamb.textContent = '☰';
+}));
+
+/* Menu ativo conforme a seção visível */
+const links = [...menu.querySelectorAll('a')];
+const obsMenu = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      links.forEach(a => a.classList.toggle('ativo', a.hash === '#' + e.target.id));
+    }
+  });
+}, {rootMargin: '-35% 0px -55% 0px'});
+links.forEach(a => {
+  const secao = document.querySelector(a.hash);
+  if (secao) obsMenu.observe(secao);
+});
+
+/* Animação suave ao rolar */
+const obsRevelar = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visivel');
+      obsRevelar.unobserve(e.target);
+    }
+  });
+}, {threshold: .12});
+document.querySelectorAll('.revelar').forEach(el => obsRevelar.observe(el));
+
+const fmt = n => n.toLocaleString('pt-BR', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+
+/* Calculadora de concreto */
+document.getElementById('formConcreto').addEventListener('submit', e => {
+  e.preventDefault();
+  const volume = Number(comprimento.value) * Number(largura.value) * Number(espessura.value);
+  const m = Number(margem.value) || 0;
+  const r = document.getElementById('resConcreto');
+  r.style.display = 'block';
+  r.innerHTML = 'Volume: ' + fmt(volume) + ' m³<br>Com ' + fmt(m) + '% de margem: ' + fmt(volume * (1 + m / 100)) + ' m³';
+});
+
+/* Calculadora de área */
+const forma = document.getElementById('forma');
+function ajustarForma() {
+  const circulo = forma.value === 'circulo';
+  rotuloA.textContent = circulo ? 'Raio (m)' : (forma.value === 'triangulo' ? 'Base (m)' : 'Comprimento (m)');
+  rotuloB.style.display = circulo ? 'none' : 'block';
+  medidaB.style.display = circulo ? 'none' : 'block';
+  medidaB.required = !circulo;
+}
+forma.addEventListener('change', ajustarForma);
+ajustarForma();
+
+document.getElementById('formArea').addEventListener('submit', e => {
+  e.preventDefault();
+  const a = Number(medidaA.value), b = Number(medidaB.value);
+  const area = forma.value === 'circulo' ? Math.PI * a * a
+             : forma.value === 'triangulo' ? a * b / 2
+             : a * b;
+  const r = document.getElementById('resArea');
+  r.style.display = 'block';
+  r.textContent = 'Área calculada: ' + fmt(area) + ' m²';
+});
+
+/* Formulário que monta a mensagem do WhatsApp */
+document.getElementById('formContato').addEventListener('submit', e => {
+  e.preventDefault();
+  const texto = 'Olá, Adeildo. Sou ' + nome.value.trim() + ', de ' + cidade.value.trim() +
+    '. Assunto: ' + assunto.value + '. ' + mensagem.value.trim();
+  window.open('https://wa.me/5513981864765?text=' + encodeURIComponent(texto), '_blank', 'noopener');
+});
+
+document.getElementById('ano').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
